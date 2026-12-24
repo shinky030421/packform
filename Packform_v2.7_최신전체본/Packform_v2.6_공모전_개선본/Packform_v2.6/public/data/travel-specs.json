@@ -1,0 +1,76 @@
+[
+  {
+    "id": "anker-nano-power-bank-10k-45w",
+    "name": "Anker Nano Power Bank 10K 45W (A1638)",
+    "dimensions": [
+      5.05,
+      8.15,
+      3.61
+    ],
+    "kind": "product",
+    "basis": "제조사 본체 치수, 인치 환산",
+    "source": "https://www.anker.com/products/a1638-10k-45w-power-bank",
+    "original": "3.21 × 1.99 × 1.42 in"
+  },
+  {
+    "id": "737-파워뱅크",
+    "name": "Anker 737 Power Bank",
+    "dimensions": [
+      5.45,
+      15.58,
+      4.88
+    ],
+    "kind": "product",
+    "basis": "제조사 본체 치수",
+    "source": "https://service.anker.com/product-description/a085g000004xGWmAAM?recordId=a085g000004xGWmAAM"
+  },
+  {
+    "id": "apple-airpods-pro-3-2",
+    "name": "Apple AirPods Pro 3 (충전 케이스 포함)",
+    "dimensions": [
+      6.22,
+      4.72,
+      2.18
+    ],
+    "kind": "product",
+    "basis": "제조사 충전 케이스 치수",
+    "source": "https://support.apple.com/ko-kr/125135"
+  },
+  {
+    "id": "samsung-galaxy-buds-4-pro-2",
+    "name": "Samsung Galaxy Buds4 Pro (충전 케이스 포함)",
+    "dimensions": [
+      5.1,
+      5.1,
+      2.83
+    ],
+    "kind": "product",
+    "basis": "제조사 충전 케이스 치수",
+    "source": "https://news.samsung.com/us/samsung-unveils-galaxy-buds4-series-best-hi-fi-sound-enhanced-comfort-fit/"
+  },
+  {
+    "id": "philips-sonicare",
+    "name": "Philips Sonicare 3100 HX3671/23 (기본 세트)",
+    "dimensions": [
+      10.9,
+      22,
+      6.3
+    ],
+    "kind": "package",
+    "basis": "제조사 소비자 제품 포장 치수, 충전기 포함",
+    "source": "https://www.documents.philips.com/assets/20220228/d217bf43d6314a7189fdae4a00a548e6.pdf#page=3"
+  },
+  {
+    "id": "라운드랩-자작나무-수분-선크림",
+    "name": "라운드랩 자작나무 수분 선크림 50mL",
+    "dimensions": [
+      3.5,
+      14.7,
+      3.4
+    ],
+    "kind": "estimated",
+    "basis": "판매처 상품 치수 34×35×147의 mm 해석에 따른 수납 모델",
+    "source": "https://www.desertcart.com.my/products/531584434-birch-juice-moisturizing-sunscreen-spf-50-hydrating-lotion-like-lightweight",
+    "secondary_source": "https://www.roundlab.co.kr/product/%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EC%88%98%EB%B6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/138/category/85/display/1/"
+  }
+]

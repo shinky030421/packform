@@ -1,0 +1,74 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "functions": {
+    "api/genrank.py": {
+      "includeFiles": "public/data/**",
+      "maxDuration": 30
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/data/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/genrank?view=home"
+    },
+    {
+      "source": "/category/luggage.html",
+      "destination": "/api/genrank?view=category"
+    },
+    {
+      "source": "/purposes/:page",
+      "destination": "/api/genrank?view=purpose&page=:page"
+    },
+    {
+      "source": "/products/:purpose/:page",
+      "destination": "/api/genrank?view=product&purpose=:purpose&page=:page"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/genrank?view=sitemap"
+    },
+    {
+      "source": "/share.png",
+      "destination": "/api/genrank?view=home_image"
+    },
+    {
+      "source": "/catalog-share/category.png",
+      "destination": "/api/genrank?view=category_image"
+    },
+    {
+      "source": "/catalog-share/purposes/:page",
+      "destination": "/api/genrank?view=purpose_image&page=:page"
+    },
+    {
+      "source": "/catalog-share/products/:purpose/:page",
+      "destination": "/api/genrank?view=product_image&purpose=:purpose&page=:page"
+    }
+  ]
+}
