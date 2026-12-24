@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packform-public.vercel.app/sitemap.xml
