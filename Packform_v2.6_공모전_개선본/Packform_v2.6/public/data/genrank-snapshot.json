@@ -1,0 +1,1829 @@
+{
+  "source": "GenRank.com",
+  "captured_at": "2026-12-23",
+  "category": {
+    "key": "products-fashion-luggage",
+    "name_ko": "캐리어 및 여행가방",
+    "name_en": "Luggage & Travel Bags",
+    "name_ja": "スーツケース・旅行かばん",
+    "level": 3,
+    "geo_mode": null
+  },
+  "week_start": "2026-12-20",
+  "rankings": [
+    {
+      "id": "967b6f2e-91f9-45c4-a7a4-681566f494e6",
+      "slug": "아메리칸투어리스트",
+      "name": "아메리칸투어리스트",
+      "rank": 1,
+      "score": 146.9001,
+      "previous_rank": 1
+    },
+    {
+      "id": "6e35f312-4de2-42c5-b091-5e7a59282849",
+      "slug": "샘소나이트",
+      "name": "샘소나이트",
+      "rank": 2,
+      "score": 132.7478,
+      "previous_rank": 2
+    },
+    {
+      "id": "9321c9da-2654-4473-b294-37634063ee32",
+      "slug": "리모와",
+      "name": "리모와",
+      "rank": 3,
+      "score": 108.2159,
+      "previous_rank": 3
+    },
+    {
+      "id": "344086fa-2ab6-4c15-acc5-20de6a410a6f",
+      "slug": "로우로우",
+      "name": "로우로우",
+      "rank": 4,
+      "score": 63.7076,
+      "previous_rank": 4
+    },
+    {
+      "id": "693b5aab-c2db-4cc4-acc8-ec8114a3d5a0",
+      "slug": "브라이튼",
+      "name": "브라이튼",
+      "rank": 5,
+      "score": 56.0968,
+      "previous_rank": 5
+    },
+    {
+      "id": "fce74da7-0792-4501-9da0-12303cddc923",
+      "slug": "투미",
+      "name": "투미",
+      "rank": 6,
+      "score": 42.5393,
+      "previous_rank": 7
+    },
+    {
+      "id": "76cff766-6f5a-4b0c-ae09-fb186b68342b",
+      "slug": "national-geographic-luggage-brand",
+      "name": "National Geographic luggage brand",
+      "rank": 7,
+      "score": 41.0782,
+      "previous_rank": 6
+    },
+    {
+      "id": "fd72e31b-519e-41b5-bb17-00b87beccbf1",
+      "slug": "코르딕스",
+      "name": "코르딕스",
+      "rank": 8,
+      "score": 37.7281,
+      "previous_rank": 16
+    },
+    {
+      "id": "c991e3f5-9192-40b0-b7c1-069bde0ff490",
+      "slug": "리드볼트-쿼디",
+      "name": "리드볼트 쿼디",
+      "rank": 9,
+      "score": 35.2877,
+      "previous_rank": 9
+    },
+    {
+      "id": "080b59b1-5529-4878-b19e-98e3525a1dda",
+      "slug": "스위스밀리터리",
+      "name": "스위스밀리터리",
+      "rank": 10,
+      "score": 33.4538,
+      "previous_rank": 12
+    },
+    {
+      "id": "23bed795-30d9-4b7a-a88a-55843f4f07e7",
+      "slug": "리드볼트",
+      "name": "리드볼트",
+      "rank": 11,
+      "score": 32.1981,
+      "previous_rank": 8
+    },
+    {
+      "id": "8797a3d9-93b6-4e3c-a97c-d4d658fb43c2",
+      "slug": "lg전자",
+      "name": "LG전자",
+      "rank": 12,
+      "score": 29.9853,
+      "previous_rank": 13
+    },
+    {
+      "id": "0b265ed9-395b-46fa-8dd3-fa3ea11874aa",
+      "slug": "아이프라브",
+      "name": "아이프라브",
+      "rank": 13,
+      "score": 29.6285,
+      "previous_rank": 10
+    },
+    {
+      "id": "61fe2cbf-3c53-4117-a724-a30959ff9442",
+      "slug": "botton-carrier-cl15-adventure",
+      "name": "Botton Carrier CL15 Adventure",
+      "rank": 14,
+      "score": 26.6691,
+      "previous_rank": 18
+    },
+    {
+      "id": "67cd0a54-7226-4197-aac0-f865f9d29d13",
+      "slug": "프리퀀터-frequenter-리에베",
+      "name": "프리퀀터 (Frequenter) - 리에베",
+      "rank": 15,
+      "score": 26.6008,
+      "previous_rank": 11
+    },
+    {
+      "id": "1e8343f9-f234-4770-baad-be5e1a9661f1",
+      "slug": "삼성",
+      "name": "삼성",
+      "rank": 16,
+      "score": 25.3578,
+      "previous_rank": 17
+    },
+    {
+      "id": "e324b9d8-c106-42ba-af36-b9c8b7ec5eba",
+      "slug": "travelpro-platinum-elite",
+      "name": "Travelpro Platinum Elite",
+      "rank": 17,
+      "score": 24.2233,
+      "previous_rank": 14
+    },
+    {
+      "id": "a8d7840b-5999-4eba-bd55-38e3fa550504",
+      "slug": "away-the-carry-on-2",
+      "name": "Away The Carry-On",
+      "rank": 18,
+      "score": 24.1644,
+      "previous_rank": 35
+    },
+    {
+      "id": "eb8ef776-0bbb-4cf5-b555-ac3d2859e257",
+      "slug": "samsonite-freeform-carry-on-spinner",
+      "name": "Samsonite Freeform Carry-on Spinner",
+      "rank": 19,
+      "score": 23.7754,
+      "previous_rank": 19
+    },
+    {
+      "id": "b59a8df2-3b6a-4eb9-9f66-0aa9a97b0c0c",
+      "slug": "보튼-cl15",
+      "name": "보튼 (CL15)",
+      "rank": 20,
+      "score": 22.0224,
+      "previous_rank": 20
+    },
+    {
+      "id": "a620e9d8-8dd1-4314-bf69-4a6c16ed85e3",
+      "slug": "밤켈-아웃트래블러",
+      "name": "밤켈 아웃트래블러",
+      "rank": 21,
+      "score": 20.7826,
+      "previous_rank": 22
+    },
+    {
+      "id": "61b059f0-de35-4f3c-956c-0bb36b4f61f1",
+      "slug": "위니아",
+      "name": "위니아",
+      "rank": 22,
+      "score": 19.8897,
+      "previous_rank": 29
+    },
+    {
+      "id": "2c4cfb62-3b58-4090-a6f2-fc605a717fac",
+      "slug": "브라이튼-셀본-24인치",
+      "name": "브라이튼 셀본 (24인치)",
+      "rank": 23,
+      "score": 18.8199,
+      "previous_rank": 26
+    },
+    {
+      "id": "1ae574b2-5dcf-45ae-af96-777359b8d171",
+      "slug": "브라이튼-v",
+      "name": "브라이튼 V",
+      "rank": 24,
+      "score": 18.6122,
+      "previous_rank": 25
+    },
+    {
+      "id": "693483a1-a7b0-4269-bf8a-904bab8cca82",
+      "slug": "아메리칸투어리스터-para-lite-66-24",
+      "name": "아메리칸투어리스터 PARA-LITE 66/24",
+      "rank": 25,
+      "score": 18.5351,
+      "previous_rank": 61
+    },
+    {
+      "id": "59e7b817-66d0-4937-b130-7cbc749f49af",
+      "slug": "프레지던트",
+      "name": "프레지던트",
+      "rank": 26,
+      "score": 18.1104,
+      "previous_rank": 28
+    },
+    {
+      "id": "a04017bf-5b4e-4dd0-ace5-9695c9ce2f9d",
+      "slug": "브라이튼-브이-확장형-캐리어",
+      "name": "브라이튼 브이 확장형 캐리어",
+      "rank": 27,
+      "score": 18.0666,
+      "previous_rank": 15
+    },
+    {
+      "id": "8be15638-3d54-4b32-9179-946594f44619",
+      "slug": "samsonite-omni-pc-series",
+      "name": "Samsonite Omni PC series",
+      "rank": 28,
+      "score": 17.064,
+      "previous_rank": 37
+    },
+    {
+      "id": "7ac74ba0-7ced-4d3e-a2c5-af9974ac71d0",
+      "slug": "루이-비통",
+      "name": "루이 비통",
+      "rank": 29,
+      "score": 16.958,
+      "previous_rank": 47
+    },
+    {
+      "id": "63b3522b-5503-44d1-8add-37a1029de58f",
+      "slug": "오텍캐리어",
+      "name": "오텍캐리어",
+      "rank": 30,
+      "score": 16.9248,
+      "previous_rank": 30
+    },
+    {
+      "id": "bd2e6f7a-3166-49e4-9a2f-21ec2287a841",
+      "slug": "샘소나이트-red-toiis-blossom",
+      "name": "샘소나이트 RED TOIIS Blossom",
+      "rank": 31,
+      "score": 16.8019,
+      "previous_rank": 32
+    },
+    {
+      "id": "18b02eca-6c2a-49e0-9ce3-6eab3ea717c7",
+      "slug": "스위스밀리터리-20인치-기내용-캐리어",
+      "name": "스위스밀리터리 20인치 기내용 캐리어",
+      "rank": 32,
+      "score": 16.7936,
+      "previous_rank": 40
+    },
+    {
+      "id": "1edd3ec9-5723-463a-bf9d-75e86e6b3e4d",
+      "slug": "캐리어",
+      "name": "캐리어",
+      "rank": 33,
+      "score": 16.0146,
+      "previous_rank": 73
+    },
+    {
+      "id": "8d46e6db-b3d7-4911-a711-6cb8975d2971",
+      "slug": "코레란",
+      "name": "코레란",
+      "rank": 34,
+      "score": 15.7302,
+      "previous_rank": 24
+    },
+    {
+      "id": "9e475b60-4c89-4a1f-9232-300285992017",
+      "slug": "away-the-bigger-carry-on-2",
+      "name": "Away The Bigger Carry-On",
+      "rank": 35,
+      "score": 15.2676,
+      "previous_rank": 27
+    },
+    {
+      "id": "7c87635b-5de3-4dd6-8eed-511f9d0397a1",
+      "slug": "쌤소나이트-c-lite",
+      "name": "쌤소나이트 C-Lite",
+      "rank": 36,
+      "score": 14.4589,
+      "previous_rank": 33
+    },
+    {
+      "id": "16d27acb-00ba-4357-a6a8-9fe7c0d773d3",
+      "slug": "진스백",
+      "name": "진스백",
+      "rank": 37,
+      "score": 14.2827,
+      "previous_rank": 46
+    },
+    {
+      "id": "29d07b8d-280e-4269-82c9-e7410f95a790",
+      "slug": "브라이튼-셀본",
+      "name": "브라이튼 셀본",
+      "rank": 38,
+      "score": 14.2501,
+      "previous_rank": 49
+    },
+    {
+      "id": "ae095c4d-0431-4116-be76-b2111206ed61",
+      "slug": "샤오미-캐리어-4세대-28인치",
+      "name": "샤오미 캐리어 4세대 28인치",
+      "rank": 39,
+      "score": 14.25,
+      "previous_rank": 62
+    },
+    {
+      "id": "0654bd56-e99e-41c0-882d-57c548916b8b",
+      "slug": "리드볼트-몬딱",
+      "name": "리드볼트 몬딱",
+      "rank": 40,
+      "score": 14.1993,
+      "previous_rank": 36
+    },
+    {
+      "id": "38896c6c-1c50-46a3-9335-2bf5688f1c2f",
+      "slug": "코르딕스-론",
+      "name": "코르딕스 론",
+      "rank": 41,
+      "score": 14.0146,
+      "previous_rank": 39
+    },
+    {
+      "id": "dc5487ad-51e0-4794-9a45-b7aa83068867",
+      "slug": "앙뜨레-ha9130-하드캐리어",
+      "name": "앙뜨레 HA9130 하드캐리어",
+      "rank": 42,
+      "score": 13.6811,
+      "previous_rank": 38
+    },
+    {
+      "id": "0d207767-aa54-476b-be76-b903303f01be",
+      "slug": "프라다",
+      "name": "프라다",
+      "rank": 43,
+      "score": 13.6608,
+      "previous_rank": 58
+    },
+    {
+      "id": "5cb1e4b2-7b76-4dd3-9047-7a3a4d71bd2f",
+      "slug": "아메리칸투어리스터-gemina-pro-75-28-exp",
+      "name": "아메리칸투어리스터 GEMINA PRO 75/28 EXP",
+      "rank": 44,
+      "score": 13.4083,
+      "previous_rank": 21
+    },
+    {
+      "id": "2579e0a7-3917-4e06-894b-86a0b350b87d",
+      "slug": "쌤소나이트-proxis-55-20",
+      "name": "쌤소나이트 Proxis 55/20",
+      "rank": 45,
+      "score": 12.5,
+      "previous_rank": 23
+    },
+    {
+      "id": "c4a76e7c-c38e-41a0-94d2-2d4468e1940b",
+      "slug": "리드볼트-오딧-플랩",
+      "name": "리드볼트 오딧 플랩",
+      "rank": 46,
+      "score": 12.2071,
+      "previous_rank": 56
+    },
+    {
+      "id": "76851f2b-e6d1-4e4b-8497-f7c1167af890",
+      "slug": "쌤소나이트-enow-75-28-exp",
+      "name": "쌤소나이트 ENOW 75/28 EXP",
+      "rank": 47,
+      "score": 11.0539,
+      "previous_rank": 54
+    },
+    {
+      "id": "be588648-92d7-4082-a5c3-85e5c6948733",
+      "slug": "무인양품-하드-캐리백",
+      "name": "무인양품 하드 캐리백",
+      "rank": 48,
+      "score": 10.9468,
+      "previous_rank": 41
+    },
+    {
+      "id": "e6688fa4-e311-4866-bbe9-ccc81700ac37",
+      "slug": "만다리나덕",
+      "name": "만다리나덕",
+      "rank": 49,
+      "score": 10.7514,
+      "previous_rank": 50
+    },
+    {
+      "id": "7853d07a-d241-457c-9103-f9bc58719cb4",
+      "slug": "레전드워커",
+      "name": "레전드워커",
+      "rank": 50,
+      "score": 10.7073,
+      "previous_rank": 48
+    }
+  ],
+  "questions": [
+    {
+      "slug": "fashion-luggage-best-general",
+      "text": "캐리어 브랜드 순위 알려줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "967b6f2e-91f9-45c4-a7a4-681566f494e6",
+          "name": "아메리칸투어리스트",
+          "slug": "아메리칸투어리스트",
+          "mentions": 5
+        },
+        {
+          "id": "76cff766-6f5a-4b0c-ae09-fb186b68342b",
+          "name": "National Geographic luggage brand",
+          "slug": "national-geographic-luggage-brand",
+          "mentions": 4
+        },
+        {
+          "id": "9321c9da-2654-4473-b294-37634063ee32",
+          "name": "리모와",
+          "slug": "리모와",
+          "mentions": 4
+        },
+        {
+          "id": "6e35f312-4de2-42c5-b091-5e7a59282849",
+          "name": "샘소나이트",
+          "slug": "샘소나이트",
+          "mentions": 4
+        },
+        {
+          "id": "344086fa-2ab6-4c15-acc5-20de6a410a6f",
+          "name": "로우로우",
+          "slug": "로우로우",
+          "mentions": 3
+        },
+        {
+          "id": "fce74da7-0792-4501-9da0-12303cddc923",
+          "name": "투미",
+          "slug": "투미",
+          "mentions": 3
+        },
+        {
+          "id": "8797a3d9-93b6-4e3c-a97c-d4d658fb43c2",
+          "name": "LG전자",
+          "slug": "lg전자",
+          "mentions": 2
+        },
+        {
+          "id": "e6688fa4-e311-4866-bbe9-ccc81700ac37",
+          "name": "만다리나덕",
+          "slug": "만다리나덕",
+          "mentions": 2
+        },
+        {
+          "id": "693b5aab-c2db-4cc4-acc8-ec8114a3d5a0",
+          "name": "브라이튼",
+          "slug": "브라이튼",
+          "mentions": 2
+        },
+        {
+          "id": "1e8343f9-f234-4770-baad-be5e1a9661f1",
+          "name": "삼성",
+          "slug": "삼성",
+          "mentions": 2
+        },
+        {
+          "id": "61b059f0-de35-4f3c-956c-0bb36b4f61f1",
+          "name": "위니아",
+          "slug": "위니아",
+          "mentions": 2
+        },
+        {
+          "id": "1edd3ec9-5723-463a-bf9d-75e86e6b3e4d",
+          "name": "캐리어",
+          "slug": "캐리어",
+          "mentions": 2
+        },
+        {
+          "id": "6134c4c7-f5ca-4b61-b66f-e1a7268397a8",
+          "name": "Dior",
+          "slug": "dior",
+          "mentions": 1
+        },
+        {
+          "id": "7b877a53-ab9e-4c0f-b391-40e6b27debb8",
+          "name": "Gucci",
+          "slug": "gucci-2",
+          "mentions": 1
+        },
+        {
+          "id": "02811554-7ea9-43fc-bbcb-1f004a0ef2f1",
+          "name": "Patagonia",
+          "slug": "patagonia-2",
+          "mentions": 1
+        },
+        {
+          "id": "02d0a768-7e33-452a-b235-8614345b1e15",
+          "name": "Wiggle Wiggle",
+          "slug": "wiggle-wiggle",
+          "mentions": 1
+        },
+        {
+          "id": "7853d07a-d241-457c-9103-f9bc58719cb4",
+          "name": "레전드워커",
+          "slug": "레전드워커",
+          "mentions": 1
+        },
+        {
+          "id": "7ac74ba0-7ced-4d3e-a2c5-af9974ac71d0",
+          "name": "루이 비통",
+          "slug": "루이-비통",
+          "mentions": 1
+        },
+        {
+          "id": "23bed795-30d9-4b7a-a88a-55843f4f07e7",
+          "name": "리드볼트",
+          "slug": "리드볼트",
+          "mentions": 1
+        },
+        {
+          "id": "0a4981e5-7ba1-47fa-bf09-df490da360cd",
+          "name": "보테가 베네타 (Bottega Veneta)",
+          "slug": "보테가-베네타-bottega-veneta",
+          "mentions": 1
+        },
+        {
+          "id": "0f97f862-6d6a-457a-819e-1d5927151ea0",
+          "name": "브루넬로 쿠치넬리 (Brunello Cucinelli)",
+          "slug": "브루넬로-쿠치넬리-brunello-cucinelli",
+          "mentions": 1
+        },
+        {
+          "id": "c9e97a34-7558-4718-b7d4-bd4de067c756",
+          "name": "비토",
+          "slug": "비토",
+          "mentions": 1
+        },
+        {
+          "id": "0e0439bb-adea-4d93-a6d4-e86648053919",
+          "name": "생로랑",
+          "slug": "생로랑",
+          "mentions": 1
+        },
+        {
+          "id": "8115625d-09e5-43b0-9f51-e15073de6ed6",
+          "name": "셀본",
+          "slug": "셀본",
+          "mentions": 1
+        },
+        {
+          "id": "63b3522b-5503-44d1-8add-37a1029de58f",
+          "name": "오텍캐리어",
+          "slug": "오텍캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "fd72e31b-519e-41b5-bb17-00b87beccbf1",
+          "name": "코르딕스",
+          "slug": "코르딕스",
+          "mentions": 1
+        },
+        {
+          "id": "5e66df63-5443-4d0c-9311-c40f6cb41b16",
+          "name": "클렙튼",
+          "slug": "클렙튼",
+          "mentions": 1
+        },
+        {
+          "id": "90b386bb-02ea-4581-b180-0c3a25feb532",
+          "name": "파세코",
+          "slug": "파세코",
+          "mentions": 1
+        },
+        {
+          "id": "b4799fa2-cdc2-4980-84e8-e449ac85d2dc",
+          "name": "펜디",
+          "slug": "펜디",
+          "mentions": 1
+        },
+        {
+          "id": "0d207767-aa54-476b-be76-b903303f01be",
+          "name": "프라다",
+          "slug": "프라다",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "slug": "budget-friendly-suitcases-ko",
+      "text": "가성비 좋은 캐리어는?",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "080b59b1-5529-4878-b19e-98e3525a1dda",
+          "name": "스위스밀리터리",
+          "slug": "스위스밀리터리",
+          "mentions": 2
+        },
+        {
+          "id": "967b6f2e-91f9-45c4-a7a4-681566f494e6",
+          "name": "아메리칸투어리스트",
+          "slug": "아메리칸투어리스트",
+          "mentions": 2
+        },
+        {
+          "id": "61fe2cbf-3c53-4117-a724-a30959ff9442",
+          "name": "Botton Carrier CL15 Adventure",
+          "slug": "botton-carrier-cl15-adventure",
+          "mentions": 1
+        },
+        {
+          "id": "2498a423-d099-48d4-8edb-cd46b368cc3d",
+          "name": "로든 (브라이튼 캐리어 시리즈)",
+          "slug": "로든-브라이튼-캐리어-시리즈",
+          "mentions": 1
+        },
+        {
+          "id": "e57aac5c-8e82-4572-8ce4-b017270c4c3c",
+          "name": "롤리키드 20인치 캐리어",
+          "slug": "롤리키드-20인치-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "c977380f-33ce-48f2-a19a-6b4bf359934e",
+          "name": "루니토",
+          "slug": "루니토",
+          "mentions": 1
+        },
+        {
+          "id": "20a9a51d-80cc-4ec5-8e5f-bb8b6752ea3c",
+          "name": "루디크 루브르 미니 캐리어",
+          "slug": "루디크-루브르-미니-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "3990a0cf-a46e-4dc2-a510-05e51f3d74f7",
+          "name": "리틀앤트 다기능 하드케이스",
+          "slug": "리틀앤트-다기능-하드케이스",
+          "mentions": 1
+        },
+        {
+          "id": "9542c369-404b-4192-8603-c71d91a9f659",
+          "name": "모던하우스 16+24 확장형 캐리어 세트",
+          "slug": "모던하우스-16-24-확장형-캐리어-세트",
+          "mentions": 1
+        },
+        {
+          "id": "1c3cd8d5-f7f2-4dac-8cab-81863f05c429",
+          "name": "보튼 CL16",
+          "slug": "보튼-cl16",
+          "mentions": 1
+        },
+        {
+          "id": "693b5aab-c2db-4cc4-acc8-ec8114a3d5a0",
+          "name": "브라이튼",
+          "slug": "브라이튼",
+          "mentions": 1
+        },
+        {
+          "id": "a04017bf-5b4e-4dd0-ace5-9695c9ce2f9d",
+          "name": "브라이튼 브이 확장형 캐리어",
+          "slug": "브라이튼-브이-확장형-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "ebbb9de7-33ac-4b4d-a2ae-319b3a75415d",
+          "name": "브이",
+          "slug": "브이",
+          "mentions": 1
+        },
+        {
+          "id": "e888a014-9624-49dd-a42f-ad11f749a0a6",
+          "name": "빅패스 폴리카보네이트 캐리어",
+          "slug": "빅패스-폴리카보네이트-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "7d13c87f-03b5-4e20-8f5e-86250290ff78",
+          "name": "빌리브나인 트래블린P",
+          "slug": "빌리브나인-트래블린p",
+          "mentions": 1
+        },
+        {
+          "id": "31005533-2887-4669-be42-03e78cbd77a2",
+          "name": "셀본 여행용 캐리어",
+          "slug": "셀본-여행용-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "18b02eca-6c2a-49e0-9ce3-6eab3ea717c7",
+          "name": "스위스밀리터리 20인치 기내용 캐리어",
+          "slug": "스위스밀리터리-20인치-기내용-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "2350911e-f499-44dd-9ee5-a69c7146a91f",
+          "name": "아이프라브 초경량 벨루스",
+          "slug": "아이프라브-초경량-벨루스",
+          "mentions": 1
+        },
+        {
+          "id": "dc5487ad-51e0-4794-9a45-b7aa83068867",
+          "name": "앙뜨레 HA9130 하드캐리어",
+          "slug": "앙뜨레-ha9130-하드캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "7c267880-5359-4b98-9b87-18834cb732e3",
+          "name": "엘론",
+          "slug": "엘론",
+          "mentions": 1
+        },
+        {
+          "id": "ee359b5c-127f-43bd-99e3-ef858134d114",
+          "name": "유랑 캐리어",
+          "slug": "유랑-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "16d27acb-00ba-4357-a6a8-9fe7c0d773d3",
+          "name": "진스백",
+          "slug": "진스백",
+          "mentions": 1
+        },
+        {
+          "id": "8d46e6db-b3d7-4911-a711-6cb8975d2971",
+          "name": "코레란",
+          "slug": "코레란",
+          "mentions": 1
+        },
+        {
+          "id": "a217566e-13af-4246-9c94-12c2536565a3",
+          "name": "콜딘 64cm 여행용캐리어",
+          "slug": "콜딘-64cm-여행용캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "536c7d26-6b44-472a-b0f3-1154546cf3fe",
+          "name": "크로바 경량 하드캐리어",
+          "slug": "크로바-경량-하드캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "3768ffb2-07fb-4150-8a14-6c7ef366f9d5",
+          "name": "트레빌 M35 모닝톤",
+          "slug": "트레빌-m35-모닝톤",
+          "mentions": 1
+        },
+        {
+          "id": "6c054f65-7f4f-4949-a944-5f08353ae4c5",
+          "name": "패리티",
+          "slug": "패리티",
+          "mentions": 1
+        },
+        {
+          "id": "ec100c17-3e33-4801-b887-100d0e70dc59",
+          "name": "피믹 여행용 캐리어",
+          "slug": "피믹-여행용-캐리어",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "slug": "fashion-luggage-best-size-capacity",
+      "text": "장기 여행용 28인치 캐리어 추천해 줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "0af63844-29fa-43ac-a65e-66257fe39340",
+          "name": "델시 시큐리테크 듄 28인치",
+          "slug": "델시-시큐리테크-듄-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "4dc62ea4-45a3-4ba0-8bef-28189da42e64",
+          "name": "레투 P+2 28인치 캐리어",
+          "slug": "레투-p-2-28인치-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "0654bd56-e99e-41c0-882d-57c548916b8b",
+          "name": "리드볼트 몬딱",
+          "slug": "리드볼트-몬딱",
+          "mentions": 1
+        },
+        {
+          "id": "c991e3f5-9192-40b0-b7c1-069bde0ff490",
+          "name": "리드볼트 쿼디",
+          "slug": "리드볼트-쿼디",
+          "mentions": 1
+        },
+        {
+          "id": "a99ac5ab-61ee-4115-9ecf-dc011874c982",
+          "name": "밤켈 28인치 캐리어",
+          "slug": "밤켈-28인치-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "8eca3879-d013-4d32-bfe8-da953b2a3562",
+          "name": "밤켈 아웃트래블러 라이트 28인치",
+          "slug": "밤켈-아웃트래블러-라이트-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "b59a8df2-3b6a-4eb9-9f66-0aa9a97b0c0c",
+          "name": "보튼 (CL15)",
+          "slug": "보튼-cl15",
+          "mentions": 1
+        },
+        {
+          "id": "ca1e9cab-54ec-4c8b-bede-e9dec8fe79c3",
+          "name": "보튼 - CL15 (28인치)",
+          "slug": "보튼-cl15-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "b7cafb10-fbbc-4f6f-a8dd-fdc5f25d23ee",
+          "name": "브라이튼 - 셀본 28인치",
+          "slug": "브라이튼-셀본-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "04bdf533-8002-4762-a9f7-a3d3aa47b9d4",
+          "name": "브라이튼 로든",
+          "slug": "브라이튼-로든",
+          "mentions": 1
+        },
+        {
+          "id": "4d14d7b7-dbe6-43ba-923a-048b115f80c5",
+          "name": "브라이튼 본드 캐리어",
+          "slug": "브라이튼-본드-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "f56f06aa-46d2-474b-840e-82ad068ae1b1",
+          "name": "샘소나이트 28인치",
+          "slug": "샘소나이트-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "ae095c4d-0431-4116-be76-b2111206ed61",
+          "name": "샤오미 캐리어 4세대 28인치",
+          "slug": "샤오미-캐리어-4세대-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "481abfbd-1573-4717-9f5e-9147fa277fba",
+          "name": "쌤소나이트 EVOA Z PC",
+          "slug": "쌤소나이트-evoa-z-pc",
+          "mentions": 1
+        },
+        {
+          "id": "634b9d5b-01da-4aa7-b00a-a8278ee7c2ec",
+          "name": "쌤소나이트 블랙라벨 리치몬드 II 75/28",
+          "slug": "쌤소나이트-블랙라벨-리치몬드-ii-75-28",
+          "mentions": 1
+        },
+        {
+          "id": "7739d56c-70be-432c-925b-8362004f6a4e",
+          "name": "아메리칸 투어리스터 보니드 팩스 28인치",
+          "slug": "아메리칸-투어리스터-보니드-팩스-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "bdca2d77-d375-4396-8274-2b862e157aec",
+          "name": "아메리칸 투어리스터 제미나프로",
+          "slug": "아메리칸-투어리스터-제미나프로",
+          "mentions": 1
+        },
+        {
+          "id": "748a8bc2-a672-4ab8-b9e1-0e3b195043de",
+          "name": "아메리칸 투어리스터 프론텍",
+          "slug": "아메리칸-투어리스터-프론텍",
+          "mentions": 1
+        },
+        {
+          "id": "232e8bf2-c77e-485f-9153-0112bab37a17",
+          "name": "아메리칸투어리스터 SQUASEM 75/28 EXP TSA V2",
+          "slug": "아메리칸투어리스터-squasem-75-28-exp-tsa-v2",
+          "mentions": 1
+        },
+        {
+          "id": "01a3c887-ed17-4f06-a758-0e25a50eedee",
+          "name": "아메리칸투어리스터 UP TO THE SKY SP",
+          "slug": "아메리칸투어리스터-up-to-the-sky-sp",
+          "mentions": 1
+        },
+        {
+          "id": "4f01110e-368a-4fb0-b330-cf08d59dfe1f",
+          "name": "인포트 유니크 확장형 28인치",
+          "slug": "인포트-유니크-확장형-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "782796bf-6716-4b23-8ebc-c7e303968528",
+          "name": "잠디 방탄",
+          "slug": "잠디-방탄",
+          "mentions": 1
+        },
+        {
+          "id": "16d27acb-00ba-4357-a6a8-9fe7c0d773d3",
+          "name": "진스백",
+          "slug": "진스백",
+          "mentions": 1
+        },
+        {
+          "id": "fd72e31b-519e-41b5-bb17-00b87beccbf1",
+          "name": "코르딕스",
+          "slug": "코르딕스",
+          "mentions": 1
+        },
+        {
+          "id": "38896c6c-1c50-46a3-9335-2bf5688f1c2f",
+          "name": "코르딕스 론",
+          "slug": "코르딕스-론",
+          "mentions": 1
+        },
+        {
+          "id": "77953bb4-3046-4ed5-a9be-93b25cad5dc1",
+          "name": "코르딕스 트윈 28인치",
+          "slug": "코르딕스-트윈-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "5199505c-ef66-42fa-a7b9-49e2a33440a1",
+          "name": "타임리스 28인치 캐리어",
+          "slug": "타임리스-28인치-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "0f80f7be-073e-494e-ad3c-14858641c05f",
+          "name": "타임리스 바퀴교체 캐리어",
+          "slug": "타임리스-바퀴교체-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "27e10861-7816-4b84-bdff-e67823744be7",
+          "name": "트리피언 루프 프리미엄 28인치",
+          "slug": "트리피언-루프-프리미엄-28인치",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "slug": "fashion-luggage-best-material-durability",
+      "text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "8be15638-3d54-4b32-9179-946594f44619",
+          "name": "Samsonite Omni PC series",
+          "slug": "samsonite-omni-pc-series",
+          "mentions": 2
+        },
+        {
+          "id": "61fe2cbf-3c53-4117-a724-a30959ff9442",
+          "name": "Botton Carrier CL15 Adventure",
+          "slug": "botton-carrier-cl15-adventure",
+          "mentions": 1
+        },
+        {
+          "id": "549952da-6874-4bf1-837c-bfb89fdf1025",
+          "name": "TIMELESS 레볼리스 확장형 PC 캐리어",
+          "slug": "timeless-레볼리스-확장형-pc-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "0b681553-2097-4308-bf27-12746a5beb95",
+          "name": "내셔널지오그래픽 아테네 캐리어",
+          "slug": "내셔널지오그래픽-아테네-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "4dbda2c1-918e-4620-8441-7d72787afda4",
+          "name": "레븐 24인치 캐리어",
+          "slug": "레븐-24인치-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "b623d6f7-c2e8-4405-86d1-1720770cbe70",
+          "name": "로우로우 R 트렁크",
+          "slug": "로우로우-r-트렁크",
+          "mentions": 1
+        },
+        {
+          "id": "9321c9da-2654-4473-b294-37634063ee32",
+          "name": "리모와",
+          "slug": "리모와",
+          "mentions": 1
+        },
+        {
+          "id": "c1176129-91bd-45be-a499-3717239c56c4",
+          "name": "리모와 하이브리드",
+          "slug": "리모와-하이브리드",
+          "mentions": 1
+        },
+        {
+          "id": "aa06d3e7-f212-4e10-8ae0-7358de170100",
+          "name": "리틀앤트",
+          "slug": "리틀앤트",
+          "mentions": 1
+        },
+        {
+          "id": "a33df257-f249-4d9a-8d52-b178f5dd8aef",
+          "name": "미스틱 (쌤소나이트 캐리어)",
+          "slug": "미스틱-쌤소나이트-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "693b5aab-c2db-4cc4-acc8-ec8114a3d5a0",
+          "name": "브라이튼",
+          "slug": "브라이튼",
+          "mentions": 1
+        },
+        {
+          "id": "b7cafb10-fbbc-4f6f-a8dd-fdc5f25d23ee",
+          "name": "브라이튼 - 셀본 28인치",
+          "slug": "브라이튼-셀본-28인치",
+          "mentions": 1
+        },
+        {
+          "id": "2c4cfb62-3b58-4090-a6f2-fc605a717fac",
+          "name": "브라이튼 셀본 (24인치)",
+          "slug": "브라이튼-셀본-24인치",
+          "mentions": 1
+        },
+        {
+          "id": "00a1bbe3-2b65-4ad9-b348-667f2f4d4940",
+          "name": "샘소나이트 (Samsonite) - 프록시스(Proxis)",
+          "slug": "샘소나이트-samsonite-프록시스-proxis",
+          "mentions": 1
+        },
+        {
+          "id": "080b59b1-5529-4878-b19e-98e3525a1dda",
+          "name": "스위스밀리터리",
+          "slug": "스위스밀리터리",
+          "mentions": 1
+        },
+        {
+          "id": "24554be7-759c-41b8-9b21-b2b36568cfda",
+          "name": "스위스밀리터리 솔리오",
+          "slug": "스위스밀리터리-솔리오",
+          "mentions": 1
+        },
+        {
+          "id": "8984f9e0-98a9-45a2-840d-51523ff2244b",
+          "name": "스위스밀리터리 시그너스 포르테",
+          "slug": "스위스밀리터리-시그너스-포르테",
+          "mentions": 1
+        },
+        {
+          "id": "82644a83-a03c-40ce-a5da-02419169dd0b",
+          "name": "쌤소나이트 (Samsonite) - 프리미엄 라인업",
+          "slug": "쌤소나이트-samsonite-프리미엄-라인업",
+          "mentions": 1
+        },
+        {
+          "id": "7c87635b-5de3-4dd6-8eed-511f9d0397a1",
+          "name": "쌤소나이트 C-Lite",
+          "slug": "쌤소나이트-c-lite",
+          "mentions": 1
+        },
+        {
+          "id": "481abfbd-1573-4717-9f5e-9147fa277fba",
+          "name": "쌤소나이트 EVOA Z PC",
+          "slug": "쌤소나이트-evoa-z-pc",
+          "mentions": 1
+        },
+        {
+          "id": "54f6291a-e2c9-45a9-a669-1a54e5d9bb53",
+          "name": "쌤소나이트 기본 폴리카보네이트 라인",
+          "slug": "쌤소나이트-기본-폴리카보네이트-라인",
+          "mentions": 1
+        },
+        {
+          "id": "e3b76d92-bb59-48e9-a32c-30d771e94be8",
+          "name": "아메리칸투어리스터 DREAMI",
+          "slug": "아메리칸투어리스터-dreami",
+          "mentions": 1
+        },
+        {
+          "id": "967b6f2e-91f9-45c4-a7a4-681566f494e6",
+          "name": "아메리칸투어리스트",
+          "slug": "아메리칸투어리스트",
+          "mentions": 1
+        },
+        {
+          "id": "0b265ed9-395b-46fa-8dd3-fa3ea11874aa",
+          "name": "아이프라브",
+          "slug": "아이프라브",
+          "mentions": 1
+        },
+        {
+          "id": "fec9e6dd-716b-40fd-b249-cdee9c878369",
+          "name": "앙뜨레 HA9170",
+          "slug": "앙뜨레-ha9170",
+          "mentions": 1
+        },
+        {
+          "id": "10f615aa-5ce4-452e-879b-9681308fb473",
+          "name": "앙뜨레 HA9190",
+          "slug": "앙뜨레-ha9190",
+          "mentions": 1
+        },
+        {
+          "id": "3f80f875-5393-4976-825a-d19796d4ae85",
+          "name": "어웨이 더 캐리온",
+          "slug": "어웨이-더-캐리온",
+          "mentions": 1
+        },
+        {
+          "id": "95f30a44-c7ef-411e-a5c7-a53fb0b994c8",
+          "name": "예티 크로스로드 35L",
+          "slug": "예티-크로스로드-35l",
+          "mentions": 1
+        },
+        {
+          "id": "16d27acb-00ba-4357-a6a8-9fe7c0d773d3",
+          "name": "진스백",
+          "slug": "진스백",
+          "mentions": 1
+        },
+        {
+          "id": "003b4e1f-4cb0-4443-b526-5d36a41f6398",
+          "name": "커브(Curv)",
+          "slug": "커브-curv",
+          "mentions": 1
+        },
+        {
+          "id": "58b430c6-cdc2-438a-a008-be7c25cfb71b",
+          "name": "타임리스 투어릭 캐리어",
+          "slug": "타임리스-투어릭-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "b13ba197-f11f-4f73-a959-66cbfe969b72",
+          "name": "타임리스 폴리카보네이트",
+          "slug": "타임리스-폴리카보네이트",
+          "mentions": 1
+        },
+        {
+          "id": "dfa0325e-84ad-49af-8850-5e0449918b5f",
+          "name": "트래블프로 플래티넘 엘리트 롤라보드",
+          "slug": "트래블프로-플래티넘-엘리트-롤라보드",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "slug": "carry-suitcases-frequent-flyers-ko",
+      "text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "a8d7840b-5999-4eba-bd55-38e3fa550504",
+          "name": "Away The Carry-On",
+          "slug": "away-the-carry-on-2",
+          "mentions": 1
+        },
+        {
+          "id": "9d33a1cf-1887-4a1e-8f33-a02d593ec0bd",
+          "name": "Briggs & Riley Baseline Essential Carry-On",
+          "slug": "briggs-riley-baseline-essential-carry-on",
+          "mentions": 1
+        },
+        {
+          "id": "eb8ef776-0bbb-4cf5-b555-ac3d2859e257",
+          "name": "Samsonite Freeform Carry-on Spinner",
+          "slug": "samsonite-freeform-carry-on-spinner",
+          "mentions": 1
+        },
+        {
+          "id": "b46ab3cd-f005-4b21-989e-9eb8e72bc20a",
+          "name": "Samsonite Omni 2",
+          "slug": "samsonite-omni-2-2",
+          "mentions": 1
+        },
+        {
+          "id": "206349db-8a76-444a-b0c8-2549f5e9fd19",
+          "name": "Travelpro Maxlite 5 21\" Carry-on Spinner",
+          "slug": "travelpro-maxlite-5-21-carry-on-spinner",
+          "mentions": 1
+        },
+        {
+          "id": "fee65f40-7a63-43d6-93f9-708ac7fd9f97",
+          "name": "Travelpro Platinum Elite 21\"",
+          "slug": "travelpro-platinum-elite-21-2",
+          "mentions": 1
+        },
+        {
+          "id": "4a59d074-0ffd-4f42-8076-3c464e6d1170",
+          "name": "델시",
+          "slug": "델시",
+          "mentions": 1
+        },
+        {
+          "id": "9fc46e66-f9f4-4c6d-ad46-09c23896f844",
+          "name": "레임블 렉탱글",
+          "slug": "레임블-렉탱글",
+          "mentions": 1
+        },
+        {
+          "id": "7853d07a-d241-457c-9103-f9bc58719cb4",
+          "name": "레전드워커",
+          "slug": "레전드워커",
+          "mentions": 1
+        },
+        {
+          "id": "f8dd2655-0beb-445a-9817-cc93128ec486",
+          "name": "로디스크",
+          "slug": "로디스크",
+          "mentions": 1
+        },
+        {
+          "id": "b623d6f7-c2e8-4405-86d1-1720770cbe70",
+          "name": "로우로우 R 트렁크",
+          "slug": "로우로우-r-트렁크",
+          "mentions": 1
+        },
+        {
+          "id": "0654bd56-e99e-41c0-882d-57c548916b8b",
+          "name": "리드볼트 몬딱",
+          "slug": "리드볼트-몬딱",
+          "mentions": 1
+        },
+        {
+          "id": "c4a76e7c-c38e-41a0-94d2-2d4468e1940b",
+          "name": "리드볼트 오딧 플랩",
+          "slug": "리드볼트-오딧-플랩",
+          "mentions": 1
+        },
+        {
+          "id": "bb2d8e73-5a9c-4872-9849-fe1551ee6ed4",
+          "name": "리모와 에센셜 캐빈 (Essential Cabin)",
+          "slug": "리모와-에센셜-캐빈-essential-cabin",
+          "mentions": 1
+        },
+        {
+          "id": "693b5aab-c2db-4cc4-acc8-ec8114a3d5a0",
+          "name": "브라이튼",
+          "slug": "브라이튼",
+          "mentions": 1
+        },
+        {
+          "id": "fc6bf678-bfd6-4f7d-b316-9dd0378e3658",
+          "name": "쌤소나이트 C-Lite 55/20 EXP",
+          "slug": "쌤소나이트-c-lite-55-20-exp",
+          "mentions": 1
+        },
+        {
+          "id": "709a3609-29cd-4061-ad3b-434cae4657ef",
+          "name": "쌤소나이트 로베즈 기내용 20인치",
+          "slug": "쌤소나이트-로베즈-기내용-20인치",
+          "mentions": 1
+        },
+        {
+          "id": "906e61c6-184b-48a2-aed9-7978d181f635",
+          "name": "쌤소나이트 민박",
+          "slug": "쌤소나이트-민박",
+          "mentions": 1
+        },
+        {
+          "id": "aa2acefa-033c-4732-8114-1f9454bdbae1",
+          "name": "쌤소나이트 민터 기내용 20인치",
+          "slug": "쌤소나이트-민터-기내용-20인치",
+          "mentions": 1
+        },
+        {
+          "id": "6913afd0-d314-4d4a-b70d-7cda89a07b11",
+          "name": "쌤소나이트 에어스피너",
+          "slug": "쌤소나이트-에어스피너",
+          "mentions": 1
+        },
+        {
+          "id": "afdb0d57-eb4c-4ed6-88cc-d16487609945",
+          "name": "아메리칸투어리스터 ARGYLE",
+          "slug": "아메리칸투어리스터-argyle",
+          "mentions": 1
+        },
+        {
+          "id": "b780c42d-5073-4a87-bc44-7a7a2138b8d5",
+          "name": "아메리칸투어리스터 HUNDO",
+          "slug": "아메리칸투어리스터-hundo",
+          "mentions": 1
+        },
+        {
+          "id": "967b6f2e-91f9-45c4-a7a4-681566f494e6",
+          "name": "아메리칸투어리스트",
+          "slug": "아메리칸투어리스트",
+          "mentions": 1
+        },
+        {
+          "id": "2c8ec5b8-b4a2-49f3-b7a3-4692ca9dc475",
+          "name": "앙뜨레 B1506",
+          "slug": "앙뜨레-b1506",
+          "mentions": 1
+        },
+        {
+          "id": "ffb54917-b62f-4824-ad14-43d68d64525b",
+          "name": "앙뜨레 B1706 컴팩트",
+          "slug": "앙뜨레-b1706-컴팩트",
+          "mentions": 1
+        },
+        {
+          "id": "d5890fa8-9cb9-43d2-8327-867d45f0f0fc",
+          "name": "코르딕스 루프 위로 열리는 파일럿 캐리어",
+          "slug": "코르딕스-루프-위로-열리는-파일럿-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "7163ac96-c56a-4a3e-98b9-309a19d8652a",
+          "name": "코르딕스 플릿 20인치",
+          "slug": "코르딕스-플릿-20인치",
+          "mentions": 1
+        },
+        {
+          "id": "d7d900d2-ef3f-423e-9438-5534b7bfe073",
+          "name": "투미 알파 투어",
+          "slug": "투미-알파-투어",
+          "mentions": 1
+        },
+        {
+          "id": "f59548f7-bd53-411f-92bd-8f1e8d2528f4",
+          "name": "투미 하드케이스",
+          "slug": "투미-하드케이스",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "slug": "fashion-luggage-transactional-size-capacity",
+      "text": "10만원대 24인치 캐리어 추천해 줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "29d07b8d-280e-4269-82c9-e7410f95a790",
+          "name": "브라이튼 셀본",
+          "slug": "브라이튼-셀본",
+          "mentions": 2
+        },
+        {
+          "id": "6d37b552-836b-443e-a807-a5c22efd0b17",
+          "name": "아메리칸투어리스터 PARA-LITE",
+          "slug": "아메리칸투어리스터-para-lite",
+          "mentions": 2
+        },
+        {
+          "id": "693483a1-a7b0-4269-bf8a-904bab8cca82",
+          "name": "아메리칸투어리스터 PARA-LITE 66/24",
+          "slug": "아메리칸투어리스터-para-lite-66-24",
+          "mentions": 2
+        },
+        {
+          "id": "967b6f2e-91f9-45c4-a7a4-681566f494e6",
+          "name": "아메리칸투어리스트",
+          "slug": "아메리칸투어리스트",
+          "mentions": 2
+        },
+        {
+          "id": "292a3516-e70f-4d52-81b6-48115bac60dd",
+          "name": "CURVUS 65/24 EXP TSA",
+          "slug": "curvus-65-24-exp-tsa",
+          "mentions": 1
+        },
+        {
+          "id": "1f8119ab-27af-485b-8bbf-97c8cc62f1cc",
+          "name": "Ezylif 이지라이프 캐리어 Tsa Exp",
+          "slug": "ezylif-이지라이프-캐리어-tsa-exp",
+          "mentions": 1
+        },
+        {
+          "id": "4dbda2c1-918e-4620-8441-7d72787afda4",
+          "name": "레븐 24인치 캐리어",
+          "slug": "레븐-24인치-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "7dfe0041-cc30-4b9c-87a1-1d3b92ff3375",
+          "name": "레토 지퍼리스 알루미늄 프레임 캐리어",
+          "slug": "레토-지퍼리스-알루미늄-프레임-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "b59a8df2-3b6a-4eb9-9f66-0aa9a97b0c0c",
+          "name": "보튼 (CL15)",
+          "slug": "보튼-cl15",
+          "mentions": 1
+        },
+        {
+          "id": "8c476d3c-f283-48e2-9527-f7c2f9ab8580",
+          "name": "본드 24인치 여행용캐리어",
+          "slug": "본드-24인치-여행용캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "1ae574b2-5dcf-45ae-af96-777359b8d171",
+          "name": "브라이튼 V",
+          "slug": "브라이튼-v",
+          "mentions": 1
+        },
+        {
+          "id": "2c4cfb62-3b58-4090-a6f2-fc605a717fac",
+          "name": "브라이튼 셀본 (24인치)",
+          "slug": "브라이튼-셀본-24인치",
+          "mentions": 1
+        },
+        {
+          "id": "38b10c1c-2eba-40b2-9d06-c54348e1b996",
+          "name": "브라이튼 엘론 24인치",
+          "slug": "브라이튼-엘론-24인치",
+          "mentions": 1
+        },
+        {
+          "id": "6b23f615-a70d-4799-8d37-ce2d8a708a20",
+          "name": "브라이튼 콜딘",
+          "slug": "브라이튼-콜딘",
+          "mentions": 1
+        },
+        {
+          "id": "bdba39a1-32d5-4d1d-8c56-e9643b95633d",
+          "name": "빌리브나인 메탈프레임",
+          "slug": "빌리브나인-메탈프레임",
+          "mentions": 1
+        },
+        {
+          "id": "bd2e6f7a-3166-49e4-9a2f-21ec2287a841",
+          "name": "샘소나이트 RED TOIIS Blossom",
+          "slug": "샘소나이트-red-toiis-blossom",
+          "mentions": 1
+        },
+        {
+          "id": "080b59b1-5529-4878-b19e-98e3525a1dda",
+          "name": "스위스밀리터리",
+          "slug": "스위스밀리터리",
+          "mentions": 1
+        },
+        {
+          "id": "fc79f77a-1ff7-47e2-b8a2-aa97cfc62a81",
+          "name": "스위스밀리터리 피칼리 24인치",
+          "slug": "스위스밀리터리-피칼리-24인치",
+          "mentions": 1
+        },
+        {
+          "id": "c5ec7a5b-00f6-4b3c-993e-74e8e6f250cd",
+          "name": "아메리칸 투어리스터 페라인",
+          "slug": "아메리칸-투어리스터-페라인",
+          "mentions": 1
+        },
+        {
+          "id": "9c1bc26a-e98c-475f-808a-3311854559ff",
+          "name": "아메리칸투어리스터 DIAZIP ess 24인치",
+          "slug": "아메리칸투어리스터-diazip-ess-24인치",
+          "mentions": 1
+        },
+        {
+          "id": "d2312052-cf11-4c33-b3bf-920553b4d441",
+          "name": "아메리칸투어리스터 이지라이프",
+          "slug": "아메리칸투어리스터-이지라이프",
+          "mentions": 1
+        },
+        {
+          "id": "276f383c-4119-4ba1-8d9c-a34493f64c69",
+          "name": "아메리칸투어리스터 커버스",
+          "slug": "아메리칸투어리스터-커버스",
+          "mentions": 1
+        },
+        {
+          "id": "48ca0081-3832-47a3-9566-e53b05e0717f",
+          "name": "엘론 24인치 전면오픈 캐리어",
+          "slug": "엘론-24인치-전면오픈-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "cf83b894-dbcd-4af0-8df1-cf21dc401d74",
+          "name": "엘르 어센트 폴리카보네이트 알루미늄 캐리어",
+          "slug": "엘르-어센트-폴리카보네이트-알루미늄-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "c94e1208-5085-4ce5-9418-ed436c28df36",
+          "name": "코르딕스 플릿 65cm 24인치 캐리어",
+          "slug": "코르딕스-플릿-65cm-24인치-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "d8213c1b-c406-466c-9488-f60a0a1105bc",
+          "name": "타임리스 퓨어릭 24인치",
+          "slug": "타임리스-퓨어릭-24인치",
+          "mentions": 1
+        },
+        {
+          "id": "b6be08e7-8f39-4245-97aa-bd8411af8c5c",
+          "name": "토부그 마들렌",
+          "slug": "토부그-마들렌",
+          "mentions": 1
+        },
+        {
+          "id": "7c020977-4c97-47e8-907f-6d800ff250bd",
+          "name": "트래블기어 폴더블 24인치",
+          "slug": "트래블기어-폴더블-24인치",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "slug": "fashion-luggage-best-zipper-frame",
+      "text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "6e35f312-4de2-42c5-b091-5e7a59282849",
+          "name": "샘소나이트",
+          "slug": "샘소나이트",
+          "mentions": 3
+        },
+        {
+          "id": "967b6f2e-91f9-45c4-a7a4-681566f494e6",
+          "name": "아메리칸투어리스트",
+          "slug": "아메리칸투어리스트",
+          "mentions": 3
+        },
+        {
+          "id": "0b265ed9-395b-46fa-8dd3-fa3ea11874aa",
+          "name": "아이프라브",
+          "slug": "아이프라브",
+          "mentions": 3
+        },
+        {
+          "id": "23bed795-30d9-4b7a-a88a-55843f4f07e7",
+          "name": "리드볼트",
+          "slug": "리드볼트",
+          "mentions": 2
+        },
+        {
+          "id": "9321c9da-2654-4473-b294-37634063ee32",
+          "name": "리모와",
+          "slug": "리모와",
+          "mentions": 2
+        },
+        {
+          "id": "fd72e31b-519e-41b5-bb17-00b87beccbf1",
+          "name": "코르딕스",
+          "slug": "코르딕스",
+          "mentions": 2
+        },
+        {
+          "id": "1fdcb1cb-d909-4f5b-ab3e-17016c9d8ca1",
+          "name": "프레이나",
+          "slug": "프레이나",
+          "mentions": 2
+        },
+        {
+          "id": "76cff766-6f5a-4b0c-ae09-fb186b68342b",
+          "name": "National Geographic luggage brand",
+          "slug": "national-geographic-luggage-brand",
+          "mentions": 1
+        },
+        {
+          "id": "4d43a641-1eb2-48e3-a720-19d38ff71d03",
+          "name": "레투 (Retoo)",
+          "slug": "레투-retoo",
+          "mentions": 1
+        },
+        {
+          "id": "344086fa-2ab6-4c15-acc5-20de6a410a6f",
+          "name": "로우로우",
+          "slug": "로우로우",
+          "mentions": 1
+        },
+        {
+          "id": "b9705b77-af58-4c45-8744-e52f1b1109aa",
+          "name": "멘도자",
+          "slug": "멘도자",
+          "mentions": 1
+        },
+        {
+          "id": "693b5aab-c2db-4cc4-acc8-ec8114a3d5a0",
+          "name": "브라이튼",
+          "slug": "브라이튼",
+          "mentions": 1
+        },
+        {
+          "id": "95eed017-4a56-417f-aca6-2917b89e06e4",
+          "name": "블루밍홈",
+          "slug": "블루밍홈",
+          "mentions": 1
+        },
+        {
+          "id": "080b59b1-5529-4878-b19e-98e3525a1dda",
+          "name": "스위스밀리터리",
+          "slug": "스위스밀리터리",
+          "mentions": 1
+        },
+        {
+          "id": "a2403c0d-b21b-447a-8b96-9994227b165d",
+          "name": "인포트",
+          "slug": "인포트",
+          "mentions": 1
+        },
+        {
+          "id": "57610828-6bcf-40cc-bb85-bb45e138d020",
+          "name": "페더스캐리어",
+          "slug": "페더스캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "59e7b817-66d0-4937-b130-7cbc749f49af",
+          "name": "프레지던트",
+          "slug": "프레지던트",
+          "mentions": 1
+        },
+        {
+          "id": "8b417268-88dc-48db-a589-d2e3f02595ae",
+          "name": "프리퀀터",
+          "slug": "프리퀀터",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "slug": "fashion-luggage-best-wheel-noise",
+      "text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "id": "07a289f0-029e-40af-9e9e-af70d694392a",
+          "name": "리에베 20인치 스탠다드",
+          "slug": "리에베-20인치-스탠다드",
+          "mentions": 2
+        },
+        {
+          "id": "ce998865-3827-4ce4-a9e2-c5d39c37e456",
+          "name": "프레지던트 워크트립",
+          "slug": "프레지던트-워크트립",
+          "mentions": 2
+        },
+        {
+          "id": "67cd0a54-7226-4197-aac0-f865f9d29d13",
+          "name": "프리퀀터 (Frequenter) - 리에베",
+          "slug": "프리퀀터-frequenter-리에베",
+          "mentions": 2
+        },
+        {
+          "id": "a8d7840b-5999-4eba-bd55-38e3fa550504",
+          "name": "Away The Carry-On",
+          "slug": "away-the-carry-on-2",
+          "mentions": 1
+        },
+        {
+          "id": "e6022d73-8482-4818-8090-2ddfacdf448b",
+          "name": "Coolife",
+          "slug": "coolife-2",
+          "mentions": 1
+        },
+        {
+          "id": "3d8f3250-5ba0-4f7f-9a3b-262ebdafee21",
+          "name": "FOCUS 포커스 캐리어",
+          "slug": "focus-포커스-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "b014f375-4853-43e1-bd58-f3659a40c906",
+          "name": "LEVEL8 Grace 20인치",
+          "slug": "level8-grace-20인치",
+          "mentions": 1
+        },
+        {
+          "id": "5b276aca-cf68-4d30-9033-e9247658cc0c",
+          "name": "LUGGEX 20인치 기내용",
+          "slug": "luggex-20인치-기내용",
+          "mentions": 1
+        },
+        {
+          "id": "e40df7b6-3b70-45e4-8235-c73b38d863f3",
+          "name": "Restackd 리스택드 캐리어 55/20 Exp",
+          "slug": "restackd-리스택드-캐리어-55-20-exp",
+          "mentions": 1
+        },
+        {
+          "id": "eb8ef776-0bbb-4cf5-b555-ac3d2859e257",
+          "name": "Samsonite Freeform Carry-on Spinner",
+          "slug": "samsonite-freeform-carry-on-spinner",
+          "mentions": 1
+        },
+        {
+          "id": "52d06b30-0d76-42fa-925e-3adffaf4acc0",
+          "name": "TRACKER 마카론 15",
+          "slug": "tracker-마카론-15",
+          "mentions": 1
+        },
+        {
+          "id": "e324b9d8-c106-42ba-af36-b9c8b7ec5eba",
+          "name": "Travelpro Platinum Elite",
+          "slug": "travelpro-platinum-elite",
+          "mentions": 1
+        },
+        {
+          "id": "d064b4f5-04ac-49ad-a0e0-e0cf85e0de05",
+          "name": "레고트 (Legodt)",
+          "slug": "레고트-legodt",
+          "mentions": 1
+        },
+        {
+          "id": "23bed795-30d9-4b7a-a88a-55843f4f07e7",
+          "name": "리드볼트",
+          "slug": "리드볼트",
+          "mentions": 1
+        },
+        {
+          "id": "a620e9d8-8dd1-4314-bf69-4a6c16ed85e3",
+          "name": "밤켈 아웃트래블러",
+          "slug": "밤켈-아웃트래블러",
+          "mentions": 1
+        },
+        {
+          "id": "f44f8559-be78-4796-995b-76e673519e40",
+          "name": "브린지 N01",
+          "slug": "브린지-n01",
+          "mentions": 1
+        },
+        {
+          "id": "3a298be8-8e98-48d2-8b4e-be8aa013d639",
+          "name": "비토 여행용 캐리어",
+          "slug": "비토-여행용-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "3371ba17-0a64-4bf5-bc30-98cdaff0d2b0",
+          "name": "쌤소나이트레드 TOIIS C",
+          "slug": "쌤소나이트레드-toiis-c",
+          "mentions": 1
+        },
+        {
+          "id": "fd1409e0-5858-44e8-ab2f-9b19d39eb001",
+          "name": "아리따운걸스 풀메탈 알루미늄",
+          "slug": "아리따운걸스-풀메탈-알루미늄",
+          "mentions": 1
+        },
+        {
+          "id": "7d7a8d71-4ccb-44da-861f-9284888d4408",
+          "name": "위비아",
+          "slug": "위비아",
+          "mentions": 1
+        },
+        {
+          "id": "ab636c8b-044d-4bf2-ad4c-2cc548af89bd",
+          "name": "유랑 여행용 캐리어 24인치",
+          "slug": "유랑-여행용-캐리어-24인치",
+          "mentions": 1
+        },
+        {
+          "id": "88461a0c-fe82-4d2f-aed6-6936c3c6b6f6",
+          "name": "캄스 S클래식",
+          "slug": "캄스-s클래식",
+          "mentions": 1
+        },
+        {
+          "id": "fd72e31b-519e-41b5-bb17-00b87beccbf1",
+          "name": "코르딕스",
+          "slug": "코르딕스",
+          "mentions": 1
+        },
+        {
+          "id": "38896c6c-1c50-46a3-9335-2bf5688f1c2f",
+          "name": "코르딕스 론",
+          "slug": "코르딕스-론",
+          "mentions": 1
+        },
+        {
+          "id": "51c7c384-f37b-42cf-aecb-5b43a29fd30d",
+          "name": "코르딕스 론 55cm 캐리어",
+          "slug": "코르딕스-론-55cm-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "d570dba0-9e72-4383-9d70-b607bc31ffa4",
+          "name": "트래블기어 ZIP",
+          "slug": "트래블기어-zip",
+          "mentions": 1
+        },
+        {
+          "id": "fde69c86-3d61-45c0-bcb6-409a0fd1700a",
+          "name": "프레지던트 워크트립 YM2098 볼베어링 휠 여행용 캐리어",
+          "slug": "프레지던트-워크트립-ym2098-볼베어링-휠-여행용-캐리어",
+          "mentions": 1
+        },
+        {
+          "id": "aad8a5e0-01d1-4d2b-a82b-9ece96899256",
+          "name": "프리퀀터 (FREQUENTER)",
+          "slug": "프리퀀터-frequenter",
+          "mentions": 1
+        },
+        {
+          "id": "815bc3e4-52ea-4bf5-bd99-1ae3d5c78de6",
+          "name": "프리퀀터 리에베 초저소음 기내용 캐리어 스탠다드형",
+          "slug": "프리퀀터-리에베-초저소음-기내용-캐리어-스탠다드형",
+          "mentions": 1
+        },
+        {
+          "id": "f3d59a1e-d49c-412f-af94-9566584ab275",
+          "name": "프리퀀터 리에베 프론트오픈",
+          "slug": "프리퀀터-리에베-프론트오픈",
+          "mentions": 1
+        },
+        {
+          "id": "1ba2d4f4-4fb5-4298-8017-753526e5236f",
+          "name": "히노모토사(社)",
+          "slug": "히노모토사-社",
+          "mentions": 1
+        }
+      ]
+    }
+  ]
+}

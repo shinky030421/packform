@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="AI의 캐리어 추천을 내 여행 짐으로 검증합니다. 수납 적합도 비교, 최소 변경 방법과 3D 배치안을 확인하고 여행 짐 목록을 저장하세요."><title>Packform — AI 캐리어 추천 검증 및 3D 수납 설계</title>
+<link rel="canonical" href="__ORIGIN__/"><meta property="og:type" content="website"><meta property="og:title" content="Packform — AI 캐리어 추천 검증 및 3D 수납 설계"><meta property="og:description" content="AI의 캐리어 추천을 내 여행 짐으로 검증합니다. 수납 적합도 비교, 최소 변경 방법과 3D 배치안을 확인하고 여행 짐 목록을 저장하세요."><meta property="og:image" content="__ORIGIN__/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>/*__CSS__*/</style></head>
+<body>
+<header class="topbar"><a class="wordmark" href="./" aria-label="Packform 홈"><span class="mark"><i></i><i></i><i></i></span>packform<span class="dot">.</span></a><span class="top-sub">가방 수납 설계</span><span class="top-spacer"></span><a class="source-top" href="https://www.genrank.com/ko-kr/c/products-fashion-luggage" target="_blank" rel="noopener">데이터 출처: GenRank.com</a></header>
+<main>
+<nav class="workspace-tabs" id="workspaceTabs" role="tablist" aria-label="작업 화면"><button type="button" id="tabDesign" role="tab" aria-selected="true" aria-controls="panelDesign">수납 설계</button><button type="button" id="tabImprove" role="tab" aria-selected="false" aria-controls="panelImprove" tabindex="-1">수납 개선</button><button type="button" id="tabTrip" role="tab" aria-selected="false" aria-controls="panelTrip" tabindex="-1">내 여행</button></nav>
+<section id="panelDesign" role="tabpanel" aria-labelledby="tabDesign">
+<div id="workbenchIntro"><div class="workspace-head"><div><h1>AI가 추천한 캐리어에 내 짐이 들어갈까?</h1><p class="scenario-intro">여행 전날 내 짐에 맞는 캐리어를 고르고, 출발할 때와 돌아올 때 실제 짐을 확인하세요.</p></div><div class="workspace-actions"><label class="sample-control"><span class="sr-only">예시 여행</span><select id="sampleSelect"><option value="winter">겨울 여행 예시</option><option value="business">출장 예시</option></select></label><button id="sampleBtn" class="quiet">예시 불러오기</button><button id="clearBtn" class="quiet">직접 입력</button><button id="undoPlan" class="quiet" hidden>원래 짐 복원</button><button id="resumePacking" class="quiet" hidden>짐 체크 이어가기</button></div></div>
+<div class="data-strip"><div><span id="apiState" role="status" aria-live="polite">수집된 GenRank 데이터 · 최신 응답 확인 중</span> <span id="apiWeek"></span> <a id="sourceQuestion" href="https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko" target="_blank" rel="noopener">질문 원문</a><span id="apiTiming" class="api-timing">API 조회 시각 확인 중</span></div><button id="apiRefresh" class="quiet" type="button">최신 데이터 갱신</button></div>
+<details class="evidence-section evidence-fold" id="evidenceFold"><summary><span class="evidence-summary-title">AI 추천 검증</span><span id="insightSummary" aria-live="polite"><!--__DEMO_SUMMARY__--></span><span class="evidence-expand">상세 비교</span></summary><div class="evidence-body"><div class="evidence-head"><h2>내 짐으로 검증한 AI 추천</h2><a id="compareJump" href="#compare-section">전체 후보 비교</a></div><div id="insight" aria-live="polite"><!--__DEMO__--></div></div></details></div>
+<div id="workbench" class="workbench">
+<aside class="inventory" id="my-items">
+  <section class="panel-section bag-section">
+  <div class="section-heading"><h2>가방</h2><span class="unit">내부 치수 · cm</span></div>
+  <label class="field-label" for="purpose">여행 목적</label>
+  <select id="purpose"><option value="carry-suitcases-frequent-flyers-ko">출장 · 기내용</option><option value="fashion-luggage-best-size-capacity">장기 여행 · 28인치</option><option value="fashion-luggage-transactional-size-capacity">중기 여행 · 24인치</option><option value="budget-friendly-suitcases-ko">가성비 여행</option></select>
+  <label class="field-label candidate-label" for="bagSelect">GenRank 추천 후보</label>
+  <select id="bagSelect"><option value="manual">직접 입력</option></select>
+  <div class="dimensions">
+    <label>가로<input id="bagW" type="number" min="1" max="300" step="0.01" placeholder="예: 35"></label>
+    <label>세로<input id="bagL" type="number" min="1" max="300" step="0.01" placeholder="예: 50"></label>
+    <label>높이<input id="bagH" type="number" min="1" max="300" step="0.01" placeholder="예: 20"></label>
+  </div><button id="applyBag" class="secondary full">가방 치수 적용</button><details class="bag-source-fold"><summary>치수·추천 출처 확인</summary><div id="bagSource" class="small muted">확인된 제품 치수만 자동 적용됩니다.</div></details>
+  </section>
+  <section class="panel-section item-section">
+    <div class="section-heading"><h2>준비할 짐 <span id="itemCount">0</span></h2><span class="unit">cm</span></div>
+    <form id="itemForm">
+      <input id="itemName" placeholder="짐 이름 (예: 접은 셔츠)" maxlength="40" required aria-label="짐 이름">
+      <div class="dimensions item-dimensions"><label>가로<input id="itemW" type="number" min="0.1" max="300" step="0.1" required></label><label>세로<input id="itemL" type="number" min="0.1" max="300" step="0.1" required></label><label>높이<input id="itemH" type="number" min="0.1" max="300" step="0.1" required></label><label>수량<input id="itemQty" type="number" min="1" max="36" step="1" value="1" required></label></div>
+      <div class="item-actions"><button id="itemSubmit" class="secondary full" type="submit">＋ 목록에 추가</button><button id="editCancel" class="quiet full" type="button" hidden>수정 취소</button></div>
+    </form>
+    <div id="sampleNotice" class="sample-notice" hidden></div>
+    <div id="inventoryList" class="inventory-list" aria-live="polite"><div class="empty-inv">짐의 크기를 입력하면 여기에 나열됩니다.</div></div>
+  </section>
+</aside>
+<section class="viewer-panel">
+  <div class="viewer-head"><div class="viewer-title"><h2>배치 미리보기</h2><span id="bagSizeText">캐리어 내부 치수</span></div><div class="mode-switch"><button id="manualMode" aria-pressed="true">직접 배치</button><button id="autoMode" aria-pressed="false">자동 배치</button></div></div>
+  <div class="calculate-bar"><button id="calculateBtn" class="primary">자동 배치 실행</button><span class="small muted">전체 짐을 한 번에 계산</span><a href="#my-items" class="jump-items">내 짐 입력·수정</a></div>
+  <div id="stage" class="stage">
+    <canvas id="canvas" tabindex="0" aria-label="가방 3D 배치 뷰. 화살표로 회전하고 직접 배치 모드에서는 상단 보기에서 클릭하여 선택한 짐을 배치합니다."></canvas>
+    <div class="stage-top"><span class="stage-indicator"><span class="tiny-status"></span><span id="viewLabel">사시도</span></span><span id="xrayLabel" class="xray-label" hidden>하단 투시 · 점선 윤곽</span></div>
+    <div class="view-controls" aria-label="시점 전환"><button id="viewIso" title="사시도" aria-label="사시도">3D</button><button id="viewTop" aria-label="상단 보기">상단</button><button id="viewBottom" aria-label="하단 보기">하단</button><button id="viewReset" aria-label="시점 초기화">↺</button></div>
+    <div id="feedback" class="feedback" aria-live="polite"></div><div class="stage-help" id="stageHelp">마우스 드래그로 회전 · 휠로 확대/축소</div>
+  </div>
+  <div class="viewer-foot"><div class="legend"><span class="legend-line"></span>가방 내부</div><div class="legend"><span class="legend-box"></span>배치된 짐</div><label class="free-toggle"><input type="checkbox" id="showFree" checked>빈 공간 표시</label><span class="viewer-foot-note">직육면체 모델</span></div>
+  <div id="manualTools" class="placement-tools"><div><strong id="selectedText">짐을 선택하세요</strong><span id="selectedHelp">목록에서 선택 후 상단 보기에서 배치할 위치를 클릭하세요.</span></div><button id="rotateBtn" class="quiet" disabled>90° 회전</button><button id="removePlaced" class="quiet" disabled>배치 해제</button></div>
+  <div class="viewer-bottom"><p id="status" role="status">예시 배치 결과가 준비되어 있습니다.</p></div>
+</section>
+<aside class="inspector">
+  <section class="panel-section results-section"><div class="section-heading"><h2>수납 결과</h2><span id="resultFlag" class="unit">대기 중</span></div>
+    <div class="capacity-numeral"><strong id="percent">0</strong><span>%</span></div><div class="meter"><div id="meterFill"></div></div><div class="metric-label"><span>사용 부피</span><span id="litreText">0 / — L</span></div>
+    <dl class="result-pairs"><div><dt>배치 완료</dt><dd id="placedCount">0개</dd></div><div><dt>미배치</dt><dd id="unplacedCount">0개</dd></div><div><dt>가방 내부 부피</dt><dd id="capacity">— L</dd></div><div><dt>남은 부피</dt><dd id="freeVolume">— L</dd></div></dl>
+    <div id="resultMessage" class="result-message">예시 짐을 계산합니다.</div><div id="resultNext" class="result-next"><p id="nextResultText" aria-live="polite">수납 결과에 맞는 다음 행동을 안내합니다.</p><button id="nextResultAction" class="primary full" type="button">자동 배치 실행</button><a id="nextResultLink" class="result-product-link" target="_blank" rel="noopener" hidden>제품 정보·치수 확인 ↗</a></div><div id="missingList" class="missing-list" aria-live="polite"></div><div class="result-actions"><button id="improveBtn" type="button" class="secondary">수납 개선</button><button id="saveBtn" class="secondary">여행 저장</button></div>
+  </section>
+  <details class="inspector-fold rec-section" id="compare-section" name="inspector-detail"><summary><span>추천 후보 비교</span><span class="genrank-tag">GenRank</span></summary><div class="fold-content"><p class="small muted">GenRank 브랜드·제품 언급 횟수와 내 짐의 수납 적합도(수납 개수 → 작은 가방 우선)를 비교합니다. 브랜드 언급은 대표 모델과 연결하며, 특정 모델이 언급됐다는 뜻은 아닙니다. 치수 근거 없는 후보는 제외합니다.</p><div class="api-status" id="apiStatus">12월 23일 수집 데이터</div>
+    <button id="compareBtn" class="secondary full">내 짐으로 비교</button><div id="recommendations" aria-live="polite"></div><a id="rankSource" href="https://www.genrank.com/ko-kr/c/products-fashion-luggage" target="_blank" rel="noopener" class="source-link">추천 데이터 출처 ↗</a>
+  </div></details>
+</aside>
+</div>
+</section>
+<section id="panelImprove" role="tabpanel" aria-labelledby="tabImprove" hidden>
+  <div class="tab-page-head"><div><h1>수납 개선</h1><p id="improveSummary" aria-live="polite">수납 설계에서 짐을 먼저 계산하세요.</p></div><button type="button" id="backToDesign" class="secondary">수납 설계로 돌아가기</button></div>
+  <div class="improvement-grid">
+    <section class="improvement-panel" id="change-section"><h2>캐리어 대안 · 짐 변경</h2><div id="decision" class="decision" aria-live="polite"></div><div id="minChange" class="change-section" aria-live="polite"></div><p class="small muted" id="changeEmpty" hidden>현재 조건에서 변경이 필요한 짐이나 검증된 대안이 없습니다.</p></section>
+    <section class="improvement-panel travel-section" id="travel-section"><h2>추가 · 대체 여행용품 <span class="genrank-tag">GenRank</span></h2><p class="small muted">치수 근거가 있고 전체 짐의 수납이 검증된 제품만 추천합니다.</p><div id="travelRecs"></div><div id="replaceRecs"></div><p class="small muted" id="travelEmpty" hidden>짐과 캐리어를 선택해 자동 배치를 실행하면 확인할 수 있습니다.</p></section>
+  </div>
+  <nav id="detailDirectory" class="detail-nav" aria-label="여행 목적별 비교 페이지"><h2>여행 목적별 캐리어 데이터</h2><!--__DIRECTORY__--></nav>
+</section>
+<section id="panelTrip" role="tabpanel" aria-labelledby="tabTrip" hidden>
+<div class="tab-page-head"><div><h1>내 여행</h1><p id="tripSummary" aria-live="polite">현재 짐과 배치를 저장하고 출발·귀국 때 확인하세요.</p></div><button id="tripToDesign" type="button" class="secondary">수납 설계로 돌아가기</button></div>
+<section class="saved-section" id="saved-section"><div class="section-heading"><h2>내 여행 저장함</h2><span class="unit">이 브라우저에만 저장</span></div><div class="save-form"><label>여행 이름<input id="tripName" maxlength="50" value="겨울 여행" placeholder="예: 1월 출장"></label><button id="saveTrip" class="primary">현재 여행 저장</button><button id="exportTrip" class="secondary">수납 계획 내보내기</button></div><div class="load-form"><label>저장한 여행<select id="savedTrips"><option value="">저장한 여행 없음</option></select></label><button id="loadTrip" class="secondary" disabled>불러오기</button><button id="deleteTrip" class="quiet" disabled>삭제</button></div><p id="savedStatus" class="small muted" role="status">짐 목록과 배치를 저장한 뒤 출발할 때 실제로 넣은 짐, 여행지에서 돌아올 때 다시 챙긴 짐을 확인하세요.</p><div id="packingChecklist" class="packing-checklist" hidden><div class="checklist-head"><div><h3 id="checklistTitle">실제 짐 체크</h3><p class="small muted" id="checklistNote">3D 수납 계산과 별개입니다. 실제 가방에 넣은 물건만 체크하세요.</p></div><div class="checklist-modes"><button id="checkOutbound" type="button" class="secondary" aria-pressed="true">출발 짐 싸기</button><button id="checkReturn" type="button" class="secondary" aria-pressed="false">돌아올 때 확인</button></div></div><div id="checkProgress" class="check-progress" role="status"></div><div id="checkItems" class="check-items"></div><p id="checkSaveStatus" class="small muted" role="status">체크할 때마다 이 브라우저에 저장됩니다.</p></div></section>
+</section>
+<footer><strong>데이터 출처: <a href="https://www.genrank.com/ko-kr/c/products-fashion-luggage" target="_blank" rel="noopener">GenRank.com</a></strong> · 제품 치수는 제조사 및 판매처 공개 자료를 참고합니다. 추정 내부 치수는 실측값이 아니며 곡면·포켓·프레임·무게·항공사 규정은 모델에 반영하지 않습니다. 자동 배치 미수납은 이번 탐색 결과이며 물리적으로 불가능하다는 판정이 아닙니다.</footer>
+</main>
+<script type="application/json" id="snapshot">/*__SNAPSHOT__*/</script>
+<script type="application/json" id="travelSnapshot">/*__TRAVEL__*/</script>
+<script type="application/json" id="travelSpecs">/*__TRAVEL_SPECS__*/</script>
+<script type="application/json" id="baseSpecs">/*__SPECS__*/</script>
+<script type="application/json" id="baseTravelSpecs">/*__TRAVEL_SPECS__*/</script>
+<script type="application/json" id="specs">/*__SPECS__*/</script>
+<script>/*__PACKING__*/</script>
+<script>/*__ANALYSIS__*/</script>
+<script>/*__APP__*/</script>
+</body></html>

@@ -1,0 +1,226 @@
+{
+  "source": "GenRank.com",
+  "captured_at": "2026-12-23",
+  "groups": [
+    {
+      "label": "보조배터리",
+      "keywords": [
+        "보조배터리",
+        "power bank",
+        "powerbank"
+      ],
+      "category": "products-electronics-power",
+      "slug": "power-banks-ko",
+      "text": "가장 좋은 보조배터리는?",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "slug": "anker-nano-power-bank-10k-45w",
+          "name": "Anker Nano Power Bank 10K 45W",
+          "mentions": 3
+        },
+        {
+          "slug": "앤커-랩탑-파워뱅크-25-000mah-165w",
+          "name": "앤커 랩탑 파워뱅크 25,000mAh 165W",
+          "mentions": 2
+        },
+        {
+          "slug": "앤커-프라임-26250mah-300w",
+          "name": "앤커 프라임 26250mAh 300W",
+          "mentions": 2
+        },
+        {
+          "slug": "737-파워뱅크",
+          "name": "737 파워뱅크",
+          "mentions": 1
+        },
+        {
+          "slug": "anker-maggo-series",
+          "name": "Anker MagGo series",
+          "mentions": 1
+        },
+        {
+          "slug": "anker-nano-10k-2",
+          "name": "Anker Nano 10K",
+          "mentions": 1
+        },
+        {
+          "slug": "cio-스마트코비-프로-슬림-smartcoby-pro-slim",
+          "name": "CIO 스마트코비 프로 슬림 (SMARTCOBY Pro SLIM)",
+          "mentions": 1
+        },
+        {
+          "slug": "eb-p3400",
+          "name": "EB-P3400",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "label": "이어폰",
+      "keywords": [
+        "이어폰",
+        "헤드폰",
+        "에어팟",
+        "earbud",
+        "headphone"
+      ],
+      "category": "products-electronics-audio",
+      "slug": "electronics-audio-best-general",
+      "text": "무선 이어폰 추천해 줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "slug": "apple-airpods-pro-3-2",
+          "name": "Apple AirPods Pro 3",
+          "mentions": 5
+        },
+        {
+          "slug": "samsung-galaxy-buds-4-pro-2",
+          "name": "Samsung Galaxy Buds 4 Pro",
+          "mentions": 5
+        },
+        {
+          "slug": "qcy-멜로버즈-프로-플러스",
+          "name": "QCY 멜로버즈 프로 플러스",
+          "mentions": 3
+        },
+        {
+          "slug": "sony-wf-1000xm6-2",
+          "name": "Sony WF-1000XM6",
+          "mentions": 3
+        },
+        {
+          "slug": "sony-wf-1000xm5-2",
+          "name": "Sony WF-1000XM5",
+          "mentions": 2
+        },
+        {
+          "slug": "삼성-갤럭시-버즈3-fe",
+          "name": "삼성 갤럭시 버즈3 FE",
+          "mentions": 2
+        },
+        {
+          "slug": "앤커-p31i",
+          "name": "앤커 P31i",
+          "mentions": 2
+        },
+        {
+          "slug": "anker-p40i-2",
+          "name": "Anker P40i",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "label": "칫솔",
+      "keywords": [
+        "칫솔",
+        "toothbrush"
+      ],
+      "category": "products-beauty-oral",
+      "slug": "beauty-oral-best-electric-toothbrush",
+      "text": "음파 전동칫솔 좋은 브랜드 추천해 줘",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "slug": "philips-sonicare",
+          "name": "Philips Sonicare",
+          "mentions": 6
+        },
+        {
+          "slug": "oa",
+          "name": "Oa",
+          "mentions": 3
+        },
+        {
+          "slug": "오클린",
+          "name": "오클린",
+          "mentions": 3
+        },
+        {
+          "slug": "xiaomi",
+          "name": "Xiaomi",
+          "mentions": 2
+        },
+        {
+          "slug": "bitvae",
+          "name": "Bitvae",
+          "mentions": 1
+        },
+        {
+          "slug": "laifen",
+          "name": "Laifen",
+          "mentions": 1
+        },
+        {
+          "slug": "panasonic-2",
+          "name": "Panasonic",
+          "mentions": 1
+        },
+        {
+          "slug": "panasonic-doltz",
+          "name": "Panasonic Doltz",
+          "mentions": 1
+        }
+      ]
+    },
+    {
+      "label": "자외선 차단제",
+      "keywords": [
+        "선크림",
+        "선케어",
+        "선스크린",
+        "썬크림",
+        "자외선 차단",
+        "sunscreen"
+      ],
+      "category": "products-beauty-suncare",
+      "slug": "sunscreens-ko",
+      "text": "가장 좋은 선크림은?",
+      "week_start": "2026-12-20",
+      "candidates": [
+        {
+          "slug": "라운드랩-자작나무-수분-선크림",
+          "name": "라운드랩 자작나무 수분 선크림",
+          "mentions": 5
+        },
+        {
+          "slug": "닥터지-그린-마일드-업-선-플러스",
+          "name": "닥터지 그린 마일드 업 선 플러스",
+          "mentions": 3
+        },
+        {
+          "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+          "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림",
+          "mentions": 3
+        },
+        {
+          "slug": "구달-맑은-어성초-진정-수분-선크림",
+          "name": "구달 맑은 어성초 진정 수분 선크림",
+          "mentions": 2
+        },
+        {
+          "slug": "달바-비건-워터풀-핑크",
+          "name": "달바 비건 워터풀 핑크",
+          "mentions": 2
+        },
+        {
+          "slug": "beauty-of-joseon-relief-sun-쌀-프로바이오틱스",
+          "name": "Beauty of Joseon Relief Sun (쌀+프로바이오틱스)",
+          "mentions": 1
+        },
+        {
+          "slug": "eltamd-uv-clear",
+          "name": "EltaMD UV Clear",
+          "mentions": 1
+        },
+        {
+          "slug": "hawaiian-tropic-everyday-active-sunscreen-spray-spf-30-2",
+          "name": "Hawaiian Tropic Everyday Active Sunscreen Spray SPF 30",
+          "mentions": 1
+        }
+      ]
+    }
+  ]
+}
